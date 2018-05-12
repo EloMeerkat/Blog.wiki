@@ -50,3 +50,4 @@
   "article_id": "int",
   "user_id": "int",
   "comment": "String"
+}
