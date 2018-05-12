@@ -76,6 +76,18 @@ Returns all existing articles
 
 ### Types _GET_
 
+## Parameters
+No
+
+## Type _GET_
+### Returns
+```json
+[
+  {article_object},
+  {article_object}
+]
+```
+
 ***
 
 # `/api/articles/category/{id}`
@@ -87,6 +99,15 @@ Returns all articles in a category
 |Parameters|   Role    |
 |      ---:|   :---:   |
 |      {id}|Category ID|
+
+## Type _GET_
+### Returns
+```json
+[
+  {article_object},
+  {article_object}
+]
+```
 
 ***
 
@@ -100,6 +121,15 @@ Return all articles with tag list
 |      ---:|             :---:                |
 |    [tags]|List of tags ID separated by comas|
 
+## Type _GET_
+### Returns
+```json
+[
+  {article_object},
+  {article_object}
+]
+```
+
 ***
 
 # `/api/category`
@@ -107,12 +137,42 @@ Add a category
 
 ### Types _POST_
 
+## Parameters
+No
+
+## Type _POST_
+### Body
+```json
+{
+  "category_title": "String"
+}
+```
+
+### Return
+```json
+{
+  "category_id": "int",
+  "category_title": "String"
+}
+```
 ***
 
 # `/api/categories`
 Return all existing categories
 
 ### Types _GET_
+
+## Parameters
+No
+
+## Type _GET_
+### Returns
+```json
+[
+  {category_object},
+  {category_object}
+]
+```
 
 ***
 
@@ -125,6 +185,36 @@ Return information on a category
 |Parameters|    Role     |
 |      ---:|    :---:    |
 |      {id}| Category ID |
+
+## Type _GET_
+### Return
+```json
+{ category_object }
+```
+
+## Type _UPDATE_
+### Body
+```json
+{
+  "category_id": "int",
+  "category_title": "String"
+}
+```
+### Returns
+If JSON `category_id` is different than the Parameter URL ID, returns an error
+```json
+{ 
+  "status": "error",
+  "code": "500",
+  "message: "Body ID different than URL ID"
+}
+```
+Otherwise, it returns the modified category
+```json
+{
+  category_object
+}
+```
 
 ***
 
