@@ -100,3 +100,21 @@ Return all existing tags
 
 # `/api/tag/{id}`
 Return tag information
+
+# `/api/user`
+Create new user and return ID
+
+# `/api/user/{id}`
+Return information of specified ID
+
+# `/api/users`
+Return users list
+
+# `/api/article/{id}/comment`
+Add new comment on article
+
+# `/api/article/{id}/comments`
+Return comments on specidied article
+
+# `/api/article/{id_article}/comment/{id_comment}`
+Return specified comment / Update comment / Delete comment
