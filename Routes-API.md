@@ -42,20 +42,9 @@ Actions on an article selected by ID
 ### Types _GET_ | _UPDATE_ | _DELETE_
 
 ## Parameters
-<table>
-  <thead>
-    <th>Parameter</th>
-    <th>Role</th>
-  </thead>
-  <tbody>
-    <tr>
-      <td>{id}</td>
-      <td>Article ID</td>
-    </tr>
-  </tbody>
-</table>
-
-
+|Parameters|   Role   |
+|      ---:|   :---:  |
+|      {id}|Article ID|
 
 ## Type _GET_ | _UPDATE_ 
 
@@ -95,18 +84,9 @@ Returns all articles in a category
 ### Types _GET_
 
 ## Parameters
-<table>
-  <thead>
-    <th>Parameter</th>
-    <th>Role</th>
-  </thead>
-  <tbody>
-    <tr>
-      <td>{id}</td>
-      <td>Category ID</td>
-    </tr>
-  </tbody>
-</table>
+|Parameters|   Role    |
+|      ---:|   :---:   |
+|      {id}|Category ID|
 
 ***
 
@@ -116,18 +96,9 @@ Return all articles with tag list
 ### Types _GET_
 
 ## Parameters
-<table>
-  <thead>
-    <th>Parameter</th>
-    <th>Role</th>
-  </thead>
-  <tbody>
-    <tr>
-      <td>[tags]</td>
-      <td>List of tags ID separated by comas</td>
-    </tr>
-  </tbody>
-</table>
+|Parameters|             Role                 |
+|      ---:|             :---:                |
+|    [tags]|List of tags ID separated by comas|
 
 ***
 
@@ -151,18 +122,9 @@ Return information on a category
 ### Types _GET_ | _UPDATE_ | _DELETE_
 
 ## Parameters
-<table>
-  <thead>
-    <th>Parameter</th>
-    <th>Role</th>
-  </thead>
-  <tbody>
-    <tr>
-      <td>{id}</td>
-      <td>Category ID</td>
-    </tr>
-  </tbody>
-</table>
+|Parameters|    Role     |
+|      ---:|    :---:    |
+|      {id}| Category ID |
 
 ***
 
@@ -186,18 +148,9 @@ Return tag information
 ### Types _GET_ | _UPDATE_ | _DELETE_
 
 ## Parameters
-<table>
-  <thead>
-    <th>Parameter</th>
-    <th>Role</th>
-  </thead>
-  <tbody>
-    <tr>
-      <td>{id}</td>
-      <td>Tag ID</td>
-    </tr>
-  </tbody>
-</table>
+|Parameters|    Role     |
+|      ---:|    :---:    |
+|      {id}|    Tag ID   |
 
 ***
 
@@ -214,18 +167,9 @@ Return information of specified ID
 ### Types _GET_ | _UPDATE_ | _DELETE_
 
 ## Parameters
-<table>
-  <thead>
-    <th>Parameter</th>
-    <th>Role</th>
-  </thead>
-  <tbody>
-    <tr>
-      <td>{id}</td>
-      <td>User ID</td>
-    </tr>
-  </tbody>
-</table>
+|Parameters|    Role     |
+|      ---:|    :---:    |
+|      {id}|   User ID   |
 
 ***
 
@@ -242,18 +186,9 @@ Add new comment on article
 ### Types _POST_
 
 ## Parameters
-<table>
-  <thead>
-    <th>Parameter</th>
-    <th>Role</th>
-  </thead>
-  <tbody>
-    <tr>
-      <td>{id}</td>
-      <td>Article ID</td>
-    </tr>
-  </tbody>
-</table>
+|Parameters|    Role     |
+|      ---:|    :---:    |
+|      {id}|  Article ID |
 
 ***
 
@@ -263,18 +198,9 @@ Return comments on specidied article
 ### Types _GET_
 
 ## Parameters
-<table>
-  <thead>
-    <th>Parameter</th>
-    <th>Role</th>
-  </thead>
-  <tbody>
-    <tr>
-      <td>{id}</td>
-      <td>Article ID</td>
-    </tr>
-  </tbody>
-</table>
+|Parameters|    Role     |
+|      ---:|    :---:    |
+|      {id}|  Article ID |
 
 ***
 
@@ -284,19 +210,7 @@ Actions on specified comments of an article
 ### Types _GET_ | _UPDATE_ | _DELETE_
 
 ## Parameters
-<table>
-  <thead>
-    <th>Parameter</th>
-    <th>Role</th>
-  </thead>
-  <tbody>
-    <tr>
-      <td>{id_article}</td>
-      <td>Article ID</td>
-    </tr>
-    <tr>
-      <td>{id_comment}</td>
-      <td>Comment ID</td>
-    </tr>
-  </tbody>
-</table>
+| Parameters |    Role     |
+|        ---:|    :---:    |
+|{id_article}|  Article ID |
+|{id_comment}|  Comment ID |
